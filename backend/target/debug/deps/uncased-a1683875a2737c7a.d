@@ -1,0 +1,11 @@
+C:\Users\mrame\Desktop\bookstore-app\bookstore-app\backend\target\debug\deps\uncased-a1683875a2737c7a.d: C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\lib.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\serde.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\owned.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\borrowed.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\as_uncased.rs
+
+C:\Users\mrame\Desktop\bookstore-app\bookstore-app\backend\target\debug\deps\libuncased-a1683875a2737c7a.rlib: C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\lib.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\serde.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\owned.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\borrowed.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\as_uncased.rs
+
+C:\Users\mrame\Desktop\bookstore-app\bookstore-app\backend\target\debug\deps\libuncased-a1683875a2737c7a.rmeta: C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\lib.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\serde.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\owned.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\borrowed.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\as_uncased.rs
+
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\lib.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\serde.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\owned.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\borrowed.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\uncased-0.9.10\src\as_uncased.rs:
