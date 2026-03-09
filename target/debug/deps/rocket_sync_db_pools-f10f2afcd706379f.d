@@ -1,0 +1,9 @@
+c:\Users\mrame\Desktop\bookstore-app\bookstore-app\backend\target\debug\deps\rocket_sync_db_pools-f10f2afcd706379f.d: C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\lib.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\poolable.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\config.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\error.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\connection.rs
+
+c:\Users\mrame\Desktop\bookstore-app\bookstore-app\backend\target\debug\deps\librocket_sync_db_pools-f10f2afcd706379f.rmeta: C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\lib.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\poolable.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\config.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\error.rs C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\connection.rs
+
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\lib.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\poolable.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\config.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\error.rs:
+C:\Users\mrame\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rocket_sync_db_pools-0.1.0\src\connection.rs:

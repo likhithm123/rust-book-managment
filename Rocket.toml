@@ -1,0 +1,6 @@
+[default.databases.postgres_db]
+url = "postgres://postgres:123@localhost/bookstore_db_v2"
+
+[default]
+port = 8001
+address = "127.0.0.1"
